@@ -1,5 +1,4 @@
-"""BMI calculator."""
-# Write code below 💖
+#Simple BMI calculator.
 
 user_input_mass = float(input("What is your mass in lbs? "))
 

@@ -1,4 +1,4 @@
-#converts fahrenheit to celsius
+#simple program to convert fahrenheit to celsius
 
 current_fahrenheit = float(input("Enter temperature in Fahrenheit: "))
 
